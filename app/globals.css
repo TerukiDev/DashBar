@@ -1,26 +1,36 @@
 @import "tailwindcss";
 
+/* DA Bisou. (relevée sur bar-bisou.com) */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --terracotta: #d48f85;
+  --creme: #f7f5e1;
+  --peche: #fef1e6;
+  --saumon: #ffbfb3;
+  --rose: #ffe7e2;
+  --sauge: #678c70;
+  --encre: #2f2e2e;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-terracotta: var(--terracotta);
+  --color-creme: var(--creme);
+  --color-peche: var(--peche);
+  --color-saumon: var(--saumon);
+  --color-rose: var(--rose);
+  --color-sauge: var(--sauge);
+  --color-encre: var(--encre);
+  --font-display: var(--font-anton);
+  --font-sans: var(--font-poppins);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--creme);
+  color: var(--encre);
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 300;
+}
+
+::selection {
+  background: var(--saumon);
+  color: var(--encre);
 }
